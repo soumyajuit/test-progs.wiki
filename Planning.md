@@ -1,3 +1,5 @@
+# Plan done
+
 1. A volume is a namespaces.
    >> All the snapshots and clones from the volume and it's snapshots should also be part of the namespace.
    
@@ -49,3 +51,6 @@
    >> If and indirect block of level L has refcount C then all the nodes underneath it will have
       refcount == C.
 8. Point 7 established the point of hierarchical refcounting.
+
+
+# Yet to be planned
